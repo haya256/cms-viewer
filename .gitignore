@@ -1,2 +1,9 @@
 # WordPressのエクスポートXML（個人データを含むためGitHubには上げない）
 data/export.xml
+
+# macOS
+.DS_Store
+
+# Bundler
+.bundle/
+vendor/bundle/
