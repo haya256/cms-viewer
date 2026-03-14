@@ -1,0 +1,21 @@
+<%# 記事詳細ページ %>
+
+<article>
+  <h2><%= @post.title %></h2>
+
+  <div class="meta" style="margin-bottom: 1.5rem;">
+    <%= format_date(@post.date) %>
+    <% @post.categories.each do |cat| %>
+      <span class="category-badge"><%= cat %></span>
+    <% end %>
+  </div>
+
+  <%# content:encoded の HTML をそのまま出力する。html_safe 相当の生出力 %>
+  <div class="post-content">
+    <%= @post.content %>
+  </div>
+</article>
+
+<p style="margin-top: 2rem;">
+  <a href="/">&larr; 一覧に戻る</a>
+</p>

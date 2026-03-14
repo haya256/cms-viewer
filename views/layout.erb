@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CMS Viewer</title>
+  <style>
+    /* シンプルなベーススタイル */
+    body {
+      font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      color: #333;
+      line-height: 1.7;
+    }
+    header {
+      border-bottom: 2px solid #333;
+      margin-bottom: 2rem;
+      padding-bottom: 0.5rem;
+    }
+    header a {
+      text-decoration: none;
+      color: inherit;
+    }
+    h1 { margin: 0; }
+    a { color: #0066cc; }
+    .meta {
+      color: #666;
+      font-size: 0.875rem;
+    }
+    .category-badge {
+      background: #eee;
+      border-radius: 3px;
+      padding: 0.1em 0.5em;
+      font-size: 0.8rem;
+      margin-right: 0.3em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><a href="/">CMS Viewer</a></h1>
+  </header>
+
+  <main>
+    <%= yield %>
+  </main>
+</body>
+</html>

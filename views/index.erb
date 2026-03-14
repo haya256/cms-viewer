@@ -1,0 +1,23 @@
+<%# 記事一覧ページ %>
+
+<h2>記事一覧 (<%= @posts.size %> 件)</h2>
+
+<% if @posts.empty? %>
+  <p>公開済みの記事が見つかりませんでした。</p>
+<% else %>
+  <ul style="list-style: none; padding: 0;">
+    <% @posts.each do |post| %>
+      <li style="margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid #eee;">
+        <div>
+          <a href="/post/<%= post.slug %>"><strong><%= post.title %></strong></a>
+        </div>
+        <div class="meta">
+          <%= format_date(post.date) %>
+          <% post.categories.each do |cat| %>
+            <span class="category-badge"><%= cat %></span>
+          <% end %>
+        </div>
+      </li>
+    <% end %>
+  </ul>
+<% end %>
